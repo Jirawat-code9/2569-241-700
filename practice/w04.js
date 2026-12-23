@@ -47,13 +47,13 @@ if (!nickname) {
 }
 
 const calculateGrade = (point) => {
-    if (point >= 60) {
+    if (point >= 90) {
         return 'A'
     } else if (point >= 80) {
         return 'B'
     } else if (point >= 70) {
         return 'C'
-    } else if (point >= 90) {
+    } else if (point >= 60) {
         return 'D'
     } else {
         return 'F'
@@ -77,3 +77,22 @@ switch (day) {
         console.log('Invalid day')
         break
 }
+
+// ---------- W04-P4: ลูป ----------
+let round = 0
+while (round < 3) {
+    console.log('round', round)
+    round++
+}
+
+for (let n = 1; n <= 12; n++) {
+    console.log(`2 x ${n} = ${2 * n}`)
+}
+
+let evenCount = 0
+for (let n = 1; n <= 20; n++) {
+    if (n % 2 === 0) {
+        evenCount++
+    }
+}
+console.log('เลขคู่ 1-20 มี', evenCount, 'ตัว')
